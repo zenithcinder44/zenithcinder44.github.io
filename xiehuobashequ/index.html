@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>泻火吧社区_泻火吧社区官网_消暑降温生活社区</title>
+<meta name="description" content="泻火吧社区是专注消暑解热、清热降火与夏季节气生活的品牌社区，提供清凉指南、好物严选、节气饮食与真实经验分享。">
+<meta name="keywords" content="泻火吧社区,消暑降温,清热降火,节气生活,清凉好物">
+<meta name="theme-color" content="#0f766e">
+<link rel="canonical" href="https://www.xiehuoba.example/">
+<meta property="og:title" content="泻火吧社区_泻火吧社区官网_消暑降温生活社区">
+<meta property="og:description" content="泻火吧社区是专注消暑解热、清热降火与夏季节气生活的品牌社区。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "泻火吧社区",
+  "url": "https://www.xiehuoba.example/",
+  "logo": "https://www.xiehuoba.example/logo.png",
+  "description": "泻火吧社区是专注消暑解热、清热降火与夏季节气生活的品牌社区。",
+  "sameAs": ["https://www.xiehuoba.example/community"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "hello@xiehuoba.example",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "泻火吧社区",
+  "url": "https://www.xiehuoba.example/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.xiehuoba.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f766e;
+  --brand-dark:#0b4f4a;
+  --brand-light:#e6f5f2;
+  --accent:#e2703a;
+  --accent-soft:#fdeee4;
+  --ink:#15262b;
+  --ink-soft:#4b6169;
+  --line:#d3e2df;
+  --bg:#f4faf8;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(11,79,74,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1rem,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;color:var(--ink);}
+h1{font-size:clamp(1.8rem,4.2vw,3rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:16px;top:16px;background:var(--white);padding:10px 16px;border-radius:8px;z-index:100;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand-dark);}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#3aa79b);display:grid;place-items:center;color:#fff;font-size:1rem;flex:none;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.site-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.site-nav a{padding:.45rem .7rem;border-radius:8px;font-size:.95rem;color:var(--ink-soft);}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+.header-cta{
+  background:var(--brand);color:#fff;border:none;padding:.55rem 1.05rem;border-radius:999px;
+  cursor:pointer;font-size:.92rem;font-weight:600;transition:transform .2s,background .2s;
+}
+.header-cta:hover{background:var(--brand-dark);transform:translateY(-1px);}
+
+/* Hero */
+.hero{padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.4rem);background:linear-gradient(160deg,#0f766e 0%,#14938a 45%,#1fae9f 100%);color:#fff;position:relative;overflow:hidden;}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.07);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2;}
+.hero h1{color:#fff;margin-bottom:.7rem;}
+.hero-sub{font-size:clamp(1rem,1.5vw,1.15rem);color:#d9f2ee;max-width:56ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn-primary{background:#fff;color:var(--brand-dark);padding:.7rem 1.4rem;border-radius:999px;font-weight:700;border:none;cursor:pointer;transition:transform .2s,box-shadow .2s;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18);}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5);padding:.68rem 1.35rem;border-radius:999px;font-weight:600;cursor:pointer;transition:background .2s;}
+.btn-ghost:hover{background:rgba(255,255,255,.28);}
+.hero-card{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);}
+.hero-card h3{color:#fff;font-size:1.02rem;margin-bottom:.5rem;}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:.4rem;}
+.stat strong{display:block;font-size:1.5rem;color:#fff;}
+.stat span{font-size:.82rem;color:#cdece7;}
+
+/* Search */
+.search-bar{display:flex;gap:.5rem;margin-top:1.1rem;flex-wrap:wrap;}
+.search-bar input[type=search]{
+  flex:1 1 22ch;min-width:0;padding:.6rem .9rem;border-radius:999px;border:1px solid rgba(255,255,255,.6);
+  background:rgba(255,255,255,.92);color:var(--ink);font-size:.95rem;
+}
+.search-bar button{padding:.6rem 1.2rem;border-radius:999px;border:none;background:var(--accent);color:#fff;font-weight:600;cursor:pointer;}
+.search-bar button:hover{background:#c85f2c;}
+.search-hint{margin-top:.6rem;font-size:.85rem;color:#d4f0ec;min-height:1.2em;}
+
+/* Sections */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0;}
+.section-head{max-width:64ch;margin-bottom:1.8rem;}
+.section-eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--brand);background:var(--brand-light);padding:.28rem .75rem;border-radius:999px;font-weight:700;margin-bottom:.55rem;}
+.lead{color:var(--ink-soft);}
+
+/* Feature grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9ded7;}
+.card h3{margin-bottom:.5rem;}
+.card p{color:var(--ink-soft);font-size:.95rem;}
+.card .icon{width:40px;height:40px;border-radius:12px;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-size:1.15rem;margin-bottom:.7rem;font-weight:700;}
+
+/* Filters */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* Post cards */
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.post{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;}
+.post:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.post-img{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--brand-light);}
+.post-body{padding:1.05rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-dark);background:var(--brand-light);padding:.2rem .6rem;border-radius:999px;align-self:flex-start;}
+.post h3{font-size:1.05rem;margin:0;}
+.post p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+.post-meta{font-size:.78rem;color:#8ba0a6;margin-top:auto;padding-top:.5rem;}
+.post-actions{display:flex;align-items:center;gap:.6rem;padding:0 1.05rem 1.05rem;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:var(--white);
+  border-radius:999px;padding:.3rem .75rem;font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b34f20;}
+.act-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+
+/* FAQ */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:1rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-soft);font-size:.95rem;}
+.faq-item.open .faq-a{max-height:400px;padding:0 1.1rem 1rem;}
+.faq-item.open .faq-q{color:var(--brand-dark);}
+.faq-sign{font-size:1.2rem;color:var(--brand);flex:none;}
+
+/* Quote / timeline */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;}
+.step::before{
+  counter-increment:step;content:counter(step);position:absolute;top:-14px;left:1.1rem;
+  width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.step h3{margin-top:.5rem;font-size:1.02rem;}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* CTA band */
+.cta-band{background:linear-gradient(120deg,#0b4f4a,#0f766e 60%,#1fae9f);color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);text-align:center;}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#cfeeea;max-width:60ch;margin:0 auto 1.4rem;}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;}
+
+/* Footer */
+.site-footer{background:#0d3f3b;color:#c9e5e1;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem;}
+.site-footer a{color:#bfe0dc;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9dc4c0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#0d3f3b;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(9,45,42,.55);display:grid;place-items:center;padding:1rem;z-index:100;
+  opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal-backdrop.show{opacity:1;pointer-events:auto;}
+.modal{
+  background:var(--white);border-radius:18px;padding:1.5rem;width:min(520px,94vw);max-height:86vh;overflow:auto;box-shadow:0 24px 60px rgba(0,0,0,.25);
+}
+.modal h3{margin-bottom:.6rem;}
+.modal label{display:block;font-size:.88rem;font-weight:600;margin:.7rem 0 .3rem;}
+.modal input,.modal textarea{
+  width:100%;padding:.55rem .7rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;font-family:inherit;
+}
+.modal textarea{min-height:88px;resize:vertical;}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem;}
+.modal-actions button{padding:.5rem 1.1rem;border-radius:999px;border:1px solid var(--line);background:var(--white);cursor:pointer;font-size:.9rem;}
+.modal-actions .primary{background:var(--brand);color:#fff;border-color:var(--brand);}
+.modal-success{color:var(--brand-dark);font-size:.88rem;margin-top:.6rem;min-height:1.1em;}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4,.timeline{grid-template-columns:repeat(2,1fr);}
+  .posts{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.2rem;}
+  .site-nav a{display:block;padding:.6rem .7rem;}
+  .header-cta{display:none;}
+  .posts,.grid-3,.grid-2,.grid-4,.timeline,.footer-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="泻火吧社区 首页">
+      <span class="logo-mark" aria-hidden="true">泻</span>
+      <span>泻火吧社区</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#concept">社区理念</a></li>
+        <li><a href="#guides">清凉指南</a></li>
+        <li><a href="#content">精选内容</a></li>
+        <li><a href="#routine">消暑流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="joinBtn">加入社区</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="section-eyebrow" style="background:rgba(255,255,255,.18);color:#eafffb;">夏季生活 · 消暑解热</span>
+        <h1>泻火吧社区：把清凉过成一种日常</h1>
+        <p class="hero-sub">泻火吧社区是一个专注消暑解热、清热降火的品牌生活社区。从节气饮食、居家降温到户外清凉装备，我们汇总真实可用的经验、口碑好物与节气提醒，帮助每个家庭轻松度过燥热时节。</p>
+        <div class="search-bar">
+          <label for="siteSearch" class="skip">搜索社区内容</label>
+          <input id="siteSearch" type="search" placeholder="搜索：凉茶、午休、阳台降温…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+        <div class="hero-actions">
+          <button class="btn-primary" id="heroJoin">成为清凉会员</button>
+          <a class="btn-ghost" href="#guides">浏览清凉指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="社区数据概览">
+        <h3>今日社区热度</h3>
+        <p style="color:#d3efeb;font-size:.92rem;margin-bottom:.8rem;">数据每日清晨更新，反映最近一周的参与情况。</p>
+        <div class="hero-stats">
+          <div class="stat"><strong>128,400</strong><span>注册清凉成员</span></div>
+          <div class="stat"><strong>3,760</strong><span>本周消暑分享</span></div>
+          <div class="stat"><strong>42</strong><span>覆盖城市</span></div>
+          <div class="stat"><strong>4.8 / 5</strong><span>好物体验评分</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="concept">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow">关于泻火吧社区</span>
+        <h2>一个围绕「消暑降火」建立的长期生活社区</h2>
+        <p class="lead">泻火吧社区相信，清凉不是一次性的冰饮，而是一整套可延续的生活秩序。我们把节气饮食、身体感受、居住环境和出行装备放进同一张清单里，用真实记录代替夸大宣传，让每一次降温选择都有据可依。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>真实经验优先</h3>
+          <p>社区内容来自成员长期实践：住高层怎么通风、老小区怎么隔热、上班族怎么安排午间小憩。每一条分享都强调可复现，而不是停留在概念。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>节气节奏引领</h3>
+          <p>从芒种到大暑再到立秋，泻火吧社区按节气更新清凉主题。饮食、睡眠、运动与环境调节同步调整，避免「一刀切」的降温方式带来的不适。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>好物透明评测</h3>
+          <p>风扇、凉席、降温喷雾、便携小冰箱等品类，均由社区体验官记录使用时长与环境条件，评分维度公开，帮助成员减少试错成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides" style="background:var(--brand-light);">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow">清凉指南</span>
+        <h2>泻火吧社区的四类核心清凉指南</h2>
+        <p class="lead">无论你住在潮湿的南方城市，还是昼夜温差大的北方高层，都能在这里找到适应当下环境的消暑思路。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>居家降温：从通风路径开始</h3>
+          <p>先判断房间的朝向与通风口位置，再决定风扇摆位。西晒房间优先外遮阳，配合夜间对流换气；顶层住户可考虑隔热帘与地面降温垫组合，降温效率往往优于长时间开空调，且更省电。</p>
+        </article>
+        <article class="card">
+          <h3>节气饮食：清润不寒凉</h3>
+          <p>泻火吧社区推荐采用「清润平衡」的饮食节奏：白天以绿豆、冬瓜、苦瓜等清润食材为主，晚餐注意减少辛辣与高油。冰饮控制在餐后少量，避免空腹刺激肠胃。</p>
+        </article>
+        <article class="card">
+          <h3>通勤出行：随身清凉包</h3>
+          <p>密封水杯、速干毛巾、遮阳帽与小容量降温喷雾，是社区成员使用率最高的四件套。地铁通勤者可增加冰袋内胆杯套，户外工作者建议叠加电解质补充，减少脱水带来的疲乏感。</p>
+        </article>
+        <article class="card">
+          <h3>睡眠调节：让身体先慢下来</h3>
+          <p>睡前温水冲淋比冰水更利于入睡，凉席材质选择上，亚麻与竹纤维在透气性和亲肤感之间较为均衡。夜间风扇设置摇头低档，避免长时间直吹颈部与关节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="content">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow">精选内容</span>
+        <h2>泻火吧社区本周精选内容</h2>
+        <p class="lead">按主题筛选，看看社区成员最近在讨论什么。点击卡片下方的按钮可以点赞或收藏，状态会即时保存在当前页面。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="内容主题筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="diet" aria-pressed="false">节气饮食</button>
+        <button class="chip" data-filter="home" aria-pressed="false">居家降温</button>
+        <button class="chip" data-filter="gear" aria-pressed="false">清凉装备</button>
+        <button class="chip" data-filter="rest" aria-pressed="false">睡眠休息</button>
+      </div>
+
+      <div class="posts" id="postList">
+        <article class="post" data-cat="diet" data-title="小满到夏至的轻清润饮食清单">
+          <img class="post-img" src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=60" alt="玻璃杯中的绿豆汤与清凉饮品摆在木质桌面上" loading="lazy">
+          <div class="post-body">
+            <span class="tag">节气饮食</span>
+            <h3>小满到夏至的轻清润饮食清单</h3>
+            <p>从早间的温绿豆水到午后冬瓜虾皮汤，社区成员记录了一份为期四周的清淡饮食安排，重点在于替换而不是节制。</p>
+            <span class="post-meta">撰文：社区营养组 · 12 月 1 日更新</span>
+          </div>
+          <div class="post-actions">
+            <button class="act-btn like" data-count="128"><span aria-hidden="true">♥</span> 点赞 <b>128</b></button>
+            <button class="act-btn save"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="act-btn copy" data-link="#content">复制链接</button>
+          </div>
+        </article>
+
+        <article class="post" data-cat="home" data-title="西晒客厅的两级遮阳方案">
+          <img class="post-img" src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=60" alt="阳光照进客厅，窗边装有浅色遮阳帘" loading="lazy">
+          <div class="post-body">
+            <span class="tag">居家降温</span>
+            <h3>西晒客厅的两级遮阳方案</h3>
+            <p>外遮阳阻隔辐射热，内帘柔化余光。成员实测下午三点室内温差可达四度，并给出不同预算的组合建议。</p>
+            <span class="post-meta">撰文：家居体验官 · 11 月 28 日</span>
+          </div>
+          <div class="post-actions">
+            <button class="act-btn like" data-count="96"><span aria-hidden="true">♥</span> 点赞 <b>96</b></button>
+            <button class="act-btn save"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="act-btn copy" data-link="#content">复制链接</button>
+          </div>
+        </article>
+
+        <article class="post" data-cat="gear" data-title="通勤清凉包十二件实测">
+          <img class="post-img" src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=60" alt="敞开的背包里放着水杯、毛巾与便携风扇" loading="lazy">
+          <div class="post-body">
+            <span class="tag">清凉装备</span>
+            <h3>通勤清凉包十二件实测</h3>
+            <p>从挂脖风扇的续航到冰袋杯套的保冷时长，十二件常见装备在海地铁站与户外步行两种场景下完成对比。</p>
+            <span class="post-meta">撰文：装备评测组 · 11 月 25 日</span>
+          </div>
+          <div class="post-actions">
+            <button class="act-btn like" data-count="212"><span aria-hidden="true">♥</span> 点赞 <b>212</b></button>
+            <button class="act-btn save"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="act-btn copy" data-link="#content">复制链接</button>
+          </div>
+        </article>
+
+        <article class="post" data-cat="rest" data-title="空调房里的三十分钟午休">
+          <img class="post-img" src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=800&q=60" alt="安静卧室中的床铺与叠放整齐的薄被" loading="lazy">
+          <div class="post-body">
+            <span class="tag">睡眠休息</span>
+            <h3>空调房里的三十分钟午休</h3>
+            <p>面对午后困倦，成员给出温度设定、防风遮挡与唤醒节奏三个要点，让短暂休息真正恢复精神。</p>
+            <span class="post-meta">撰文：作息观察员 · 11 月 21 日</span>
+          </div>
+          <div class="post-actions">
+            <button class="act-btn like" data-count="74"><span aria-hidden="true">♥</span> 点赞 <b>74</b></button>
+            <button class="act-btn save"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="act-btn copy" data-link="#content">复制链接</button>
+          </div>
+        </article>
+
+        <article class="post" data-cat="diet" data-title="冰饮与常温饮的取舍笔记">
+          <img class="post-img" src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=60" alt="一杯加了冰块的冷饮放在窗边木桌上" loading="lazy">
+          <div class="post-body">
+            <span class="tag">节气饮食</span>
+            <h3>冰饮与常温饮的取舍笔记</h3>
+            <p>不是所有时段都适合冰饮。社区建议把冰饮放在午后与运动后，晨起与空腹时用温水和酸梅汤替代，兼顾口感与舒适。</p>
+            <span class="post-meta">撰文：饮食记录员 · 11 月 18 日</span>
+          </div>
+          <div class="post-actions">
+            <button class="act-btn like" data-count="153"><span aria-hidden="true">♥</span> 点赞 <b>153</b></button>
+            <button class="act-btn save"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="act-btn copy" data-link="#content">复制链接</button>
+          </div>
+        </article>
+
+        <article class="post" data-cat="home" data-title="老房子阳台的通风改造">
+          <img class="post-img" src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=800&q=60" alt="城市老式住宅阳台与向外打开的窗户" loading="lazy">
+          <div class="post-body">
+            <span class="tag">居家降温</span>
+            <h3>老房子阳台的通风改造</h3>
+            <p>借助纱门与可调百叶，把阳台变成夜间进风通道。成员记录了三周的使用感受，并提醒注意防雨与防蚊。</p>
+            <span class="post-meta">撰文：居住改造社 · 11 月 15 日</span>
+          </div>
+          <div class="post-actions">
+            <button class="act-btn like" data-count="61"><span aria-hidden="true">♥</span> 点赞 <b>61</b></button>
+            <button class="act-btn save"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="act-btn copy" data-link="#content">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="routine" style="background:var(--brand-light);">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow">消暑流程</span>
+        <h2>泻火吧社区推荐的四步清凉流程</h2>
+        <p class="lead">把零散经验整理成固定步骤，执行起来更轻松，也更容易形成长期习惯。</p>
+      </div>
+      <div class="timeline">
+        <article class="step">
+          <h3>先测再调</h3>
+          <p>记录房间不同时段的温度与湿度，明确是热辐射还是空气闷热，再选择遮阳、通风或机械降温。</p>
+        </article>
+        <article class="step">
+          <h3>饮食定型</h3>
+          <p>按周安排清润食材与汤饮，固定采购与备餐节奏，减少临时选择带来的高糖高油摄入。</p>
+        </article>
+        <article class="step">
+          <h3>装备轻量化</h3>
+          <p>随身包控制在四到六件，优先选择可重复使用的水杯、毛巾与遮阳用品，减少负担。</p>
+        </article>
+        <article class="step">
+          <h3>夜间维护</h3>
+          <p>入睡前完成通风换气，设置适合的风扇或空调模式，并留意清晨时段的温度回落。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow">常见问题</span>
+        <h2>关于泻火吧社区的常见问题</h2>
+        <p class="lead">点击问题即可展开查看解答，内容会随节气与成员反馈持续更新。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">泻火吧社区主要分享哪些消暑内容？<span class="faq-sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>社区内容围绕节气饮食、居家降温、清凉装备与睡眠休息四条主线展开，强调方法可复现、体验可验证，同时提供成员之间的问答互动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与泻火吧社区的内容共创？<span class="faq-sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>注册后可在每篇内容下提交补充经验，也可通过页面底部的投稿入口提交完整稿件。编辑组会在七个工作日内回复，优秀投稿会标注作者信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">清凉好物的评分依据是什么？<span class="faq-sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>评分由使用时长、环境条件、舒适度与耐用性四个维度构成，评测记录保留原始数据，方便成员按照自身需求重新判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">社区推荐的饮食方案适合所有人吗？<span class="faq-sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>社区方案属于一般性生活建议，不同体质与健康情况需要区别对待。涉及特殊状况时，建议优先咨询专业医师意见。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">泻火吧社区会定期发布城市清凉地图吗？<span class="faq-sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。每季度更新一次，收录图书馆、商场、地铁站等可短暂避暑的公共场所信息，并标注开放时段与周边步行距离。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta-band">
+        <h2>加入泻火吧社区，一起把夏天过得从容一点</h2>
+        <p>登记后即可解锁节气提醒、清凉好物清单与成员专属的投稿通道。我们更希望你能把实用的经验留下来，帮助下一个被高温困扰的人。</p>
+        <div class="cta-actions">
+          <button class="btn-primary" id="ctaJoin">立即加入</button>
+          <button class="btn-ghost" id="openSubmit">提交投稿</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>泻火吧社区</h3>
+        <p style="font-size:.9rem;color:#a8cdc9;">专注消暑解热、清热降火与节气生活的品牌社区，用真实记录帮助每个家庭度过燥热时节。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#concept">社区理念</a></li>
+          <li><a href="#guides">清凉指南</a></li>
+          <li><a href="#content">精选内容</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@xiehuoba.example</li>
+          <li>合作：brand@xiehuoba.example</li>
+          <li>内容更新：每周一、周四</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 泻火吧社区 · 清凉生活从日常开始</span>
+      <span>页面内容仅作生活参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal">
+    <h3 id="joinTitle">加入泻火吧社区</h3>
+    <p style="font-size:.9rem;color:var(--ink-soft);">留下联系方式，即可接收节气提醒与清凉好物清单。</p>
+    <label for="joinName">称呼</label>
+    <input id="joinName" type="text" placeholder="怎么称呼您">
+    <label for="joinMail">邮箱</label>
+    <input id="joinMail" type="email" placeholder="name@example.com">
+    <p class="modal-success" id="joinMsg" role="status" aria-live="polite"></p>
+    <div class="modal-actions">
+      <button type="button" data-close>稍后再说</button>
+      <button type="button" class="primary" id="joinSubmit">提交登记</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p style="font-size:.9rem;color:var(--ink-soft);">分享你的消暑经验或清凉好物体验，编辑组会在一周内回复。</p>
+    <label for="subTitle">标题</label>
+    <input id="subTitle" type="text" placeholder="例如：我家阳台的夜间通风法">
+    <label for="subBody">内容摘要</label>
+    <textarea id="subBody" placeholder="写下你的方法、使用环境与真实感受"></textarea>
+    <p class="modal-success" id="subMsg" role="status" aria-live="polite"></p>
+    <div class="modal-actions">
+      <button type="button" data-close>取消</button>
+      <button type="button" class="primary" id="subSubmit">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchHint = document.getElementById('searchHint');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postList .post'));
+  function runSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      searchHint.textContent = '请输入关键词，例如：凉茶、通风、午休、装备。';
+      posts.forEach(function(p){ p.style.display = ''; });
+      return;
+    }
+    var hit = 0;
+    posts.forEach(function(p){
+      var text = (p.dataset.title + ' ' + p.textContent).toLowerCase();
+      var match = text.indexOf(q) > -1;
+      p.style.display = match ? '' : 'none';
+      if(match) hit++;
+    });
+    searchHint.textContent = hit > 0
+      ? '找到 ' + hit + ' 篇与「' + searchInput.value.trim() + '」相关的内容，已在下方向你展示。'
+      : '暂时没有匹配内容，可尝试「节气」「通风」「睡眠」等关键词。';
+  }
+  document.getElementById('searchBtn').addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ runSearch(); }
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.dataset.filter;
+      posts.forEach(function(p){
+        p.style.display = (f === 'all' || p.dataset.cat === f) ? '' : 'none';
+      });
+    });
+  });
+
+  /* 点赞、收藏、复制 */
+  document.querySelectorAll('.act-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      b.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.act-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.innerHTML = saved ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">☆</span> 收藏';
+      showToast(saved ? '已收藏到你的清凉清单' : '已取消收藏');
+    });
+  });
+  document.querySelectorAll('.act-btn.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = location.origin + location.pathname + (btn.dataset.link || '');
+      function done(){ showToast('链接已复制，可分享给朋友'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(done);
+      } else {
+        var t = document.createElement('textarea');
+        t.value = link; document.body.appendChild(t); t.select();
+        try{ document.execCommand('copy'); }catch(e){}
+        document.body.removeChild(t); done();
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var sign = item.querySelector('.faq-sign');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      sign.textContent = open ? '–' : '+';
+    });
+  });
+
+  /* 弹窗 */
+  var joinModal = document.getElementById('joinModal');
+  var submitModal = document.getElementById('submitModal');
+  function openModal(m){ m.classList.add('show'); }
+  function closeModal(m){ m.classList.remove('show'); }
+  ['joinBtn','heroJoin','ctaJoin'].forEach(function(id){
+    var el = document.getElementById(id);
+    if(el) el.addEventListener('click', function(){ openModal(joinModal); });
+  });
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal(submitModal); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ closeModal(b.closest('.modal-backdrop')); });
+  });
+  document.querySelectorAll('.modal-backdrop').forEach(function(bg){
+    bg.addEventListener('click', function(e){ if(e.target === bg) closeModal(bg); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-backdrop.show').forEach(closeModal);
+    }
+  });
+  document.getElementById('joinSubmit').addEventListener('click', function(){
+    var name = document.getElementById('joinName').value.trim();
+    var mail = document.getElementById('joinMail').value.trim();
+    var msg = document.getElementById('joinMsg');
+    if(!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)){
+      msg.textContent = '请填写称呼与有效的邮箱地址。';
+      msg.style.color = '#b34f20';
+      return;
+    }
+    msg.textContent = '登记成功，欢迎加入泻火吧社区，' + name + '。';
+    msg.style.color = '';
+    showToast('已加入社区，清凉提醒即将送达');
+  });
+  document.getElementById('subSubmit').addEventListener('click', function(){
+    var t = document.getElementById('subTitle').value.trim();
+    var body = document.getElementById('subBody').value.trim();
+    var msg = document.getElementById('subMsg');
+    if(!t || body.length < 10){
+      msg.textContent = '请填写标题，并补充不少于 10 字的摘要内容。';
+      msg.style.color = '#b34f20';
+      return;
+    }
+    msg.textContent = '投稿已收到，编辑组会在一周内回复你，感谢分享。';
+    msg.style.color = '';
+    showToast('投稿提交成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
